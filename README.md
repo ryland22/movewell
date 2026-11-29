@@ -29,7 +29,10 @@ install/            one-off command-line scripts (blocked from the web)
    ```
    php install/create_admin.php you@example.com "Michael"
    ```
-   If your host has no terminal access, ask and we'll add a one-time web setup page instead.
+   On hosts that block hiding typed passwords (e.g. Hostinger), use the shell's hidden prompt instead:
+   ```
+   read -rs -p "New admin password: " P && echo && MOVEWELL_ADMIN_PASSWORD="$P" php install/create_admin.php you@example.com "Name"
+   ```
 6. Visit `/admin/login.php` and sign in.
 
 Requires PHP 8.0+ with `pdo_mysql`, and Apache with `.htaccess` support (`AllowOverride All`).

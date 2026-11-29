@@ -19,10 +19,14 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
 $password = getenv('MOVEWELL_ADMIN_PASSWORD') ?: '';
 if ($password === '') {
-    echo 'Password (min 10 characters): ';
-    if (DIRECTORY_SEPARATOR === '/') { shell_exec('stty -echo'); }
+    // Hide typing when the host allows it. Many shared hosts disable shell_exec,
+    // so check first instead of crashing.
+    $disabled = array_map('trim', explode(',', (string)ini_get('disable_functions')));
+    $canHide = DIRECTORY_SEPARATOR === '/' && function_exists('shell_exec') && !in_array('shell_exec', $disabled, true);
+    echo $canHide ? 'Password (min 10 characters): ' : 'Password (min 10 characters, will be visible as you type): ';
+    if ($canHide) { @shell_exec('stty -echo'); }
     $password = trim((string)fgets(STDIN));
-    if (DIRECTORY_SEPARATOR === '/') { shell_exec('stty echo'); }
+    if ($canHide) { @shell_exec('stty echo'); }
     echo "\n";
 }
 if (strlen($password) < 10) {
