@@ -100,7 +100,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
   <h2 style="max-width:18ch">Start wherever you are.</h2>
   <div class="grid-3">
     <div class="card peach"><span class="num">01</span><h3>Getting back into it</h3><p class="muted">Been away for months or years? Ease back in with simple routines that fit your life.</p></div>
-    <div class="card mint"><span class="num">02</span><h3>After pregnancy</h3><p class="muted">Reconnect with your core and pelvic floor, at a pace that respects your recovery.</p></div>
+    <div class="card mint"><span class="num">02</span><h3>As your body changes</h3><p class="muted">As you age and your body changes, build strength, balance and bone health at a pace that feels right.</p></div>
     <div class="card"><span class="num">03</span><h3>Healing from injury</h3><p class="muted">Careful, steady progress so you can trust your body and enjoy moving again.</p></div>
   </div>
 </section>
