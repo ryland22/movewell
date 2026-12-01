@@ -80,7 +80,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
     <div class="hero-copy">
       <p class="eyebrow">Weekly notes from Nicole</p>
       <h1>Feel strong, steady and <span class="mark">like yourself</span> again.</h1>
-      <p class="lede muted">Whether it's been a while, you've had a baby, or you're healing from an injury, Nicole's newsletter offers gentle, practical guidance to help you move with confidence.</p>
+      <p class="lede muted">Whether it's been a while, your body is changing with age, or you're healing from an injury, Nicole's newsletter offers gentle, practical guidance to help you move with confidence.</p>
       <?php signup_form('email', 'Join the newsletter', true, $flash); ?>
       <p class="form-note muted">Free, once a week. Unsubscribe anytime.</p>
     </div>
