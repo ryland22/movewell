@@ -61,7 +61,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=<?= (int) @filemtime(__DIR__ . '/assets/css/style.css') ?>">
 </head>
 <body>
 
@@ -80,13 +80,12 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
     <div class="hero-copy">
       <p class="eyebrow">Weekly notes from Nicole</p>
       <h1>Feel strong, steady and <span class="mark">like yourself</span> again.</h1>
-      <p class="lede muted">Whether it's been a while, you've had a baby, or you're healing from an injury, Nicole's newsletter offers gentle, practical guidance to help you move with confidence.</p>
+      <p class="lede muted">Whether it's been a while, your body is changing with age, or you're healing from an injury, Nicole's newsletter offers gentle, practical guidance to help you move with confidence.</p>
       <?php signup_form('email', 'Join the newsletter', true, $flash); ?>
       <p class="form-note muted">Free, once a week. Unsubscribe anytime.</p>
     </div>
-    <div class="hero-photo">
-      <!-- Replace with: <img src="assets/img/hero.jpg" alt="Nicole coaching a client"> -->
-      <span class="muted" style="font-size:15px">Photo: Nicole smiling with a client during a relaxed session</span>
+    <div class="hero-photo has-img">
+      <img src="assets/img/hero-nicole.jpg" width="1000" height="1334" alt="Nicole smiling and holding a pair of dumbbells in the studio, beside a pelvic health physical therapist holding a pelvis model" fetchpriority="high">
     </div>
   </section>
 </div>
@@ -101,7 +100,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
   <h2 style="max-width:18ch">Start wherever you are.</h2>
   <div class="grid-3">
     <div class="card peach"><span class="num">01</span><h3>Getting back into it</h3><p class="muted">Been away for months or years? Ease back in with simple routines that fit your life.</p></div>
-    <div class="card mint"><span class="num">02</span><h3>After pregnancy</h3><p class="muted">Reconnect with your core and pelvic floor, at a pace that respects your recovery.</p></div>
+    <div class="card mint"><span class="num">02</span><h3>As your body changes</h3><p class="muted">As you age and your body changes, build strength, balance and bone health at a pace that feels right.</p></div>
     <div class="card"><span class="num">03</span><h3>Healing from injury</h3><p class="muted">Careful, steady progress so you can trust your body and enjoy moving again.</p></div>
   </div>
 </section>
@@ -138,11 +137,11 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
         <div class="tile <?= $styles[$i % 5] ?>"<?= $w['image_path'] ? ' style="background:url(' . e($w['image_path']) . ') center/cover"' : '' ?>><?= e($w['title']) ?> · <?= e(date('F Y', strtotime($w['starts_at']))) ?></div>
       <?php endforeach; ?>
     <?php else: ?>
-      <div class="tile tall">Workshop photos coming soon</div>
-      <div class="tile peach">See more on Instagram</div>
-      <div class="tile mint">Small groups, big smiles</div>
-      <div class="tile">Gentle, guided sessions</div>
-      <div class="tile lav">Workout videos coming to YouTube</div>
+      <figure class="tile tall has-img"><img src="assets/img/workshop-form-coaching.jpg" width="800" height="1200" loading="lazy" alt="Nicole guiding a client's arm position during a hands-on form check"><figcaption>Hands-on form checks</figcaption></figure>
+      <figure class="tile has-img"><img src="assets/img/workshop-group.jpg" width="1200" height="900" loading="lazy" alt="Nicole and a smiling group of women standing arm in arm after a workshop" style="object-position:center 35%"><figcaption>Small groups, big smiles</figcaption></figure>
+      <figure class="tile has-img"><img src="assets/img/workshop-warm-up.jpg" width="1000" height="1000" loading="lazy" alt="Nicole demonstrating a lunge with arms raised overhead" style="object-position:center 5%"><figcaption>Gentle, guided sessions</figcaption></figure>
+      <figure class="tile has-img"><img src="assets/img/workshop-band-press.jpg" width="1000" height="1000" loading="lazy" alt="Nicole lying on the floor demonstrating a resistance band chest press" style="object-position:center 40%"><figcaption>See more on Instagram</figcaption></figure>
+      <figure class="tile has-img"><img src="assets/img/workshop-jump.jpg" width="1000" height="1000" loading="lazy" alt="Nicole demonstrating a jump with her arms reaching forward" style="object-position:center 12%"><figcaption>Workout videos coming to YouTube</figcaption></figure>
     <?php endif; ?>
   </div>
 </section>
@@ -165,7 +164,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
 </section>
 
 <section id="about" class="wrap section about">
-  <div class="portrait"><span class="muted" style="font-size:15px">Portrait of Nicole</span></div>
+  <div class="portrait has-img"><img src="assets/img/nicole-portrait.jpg" width="880" height="1100" loading="lazy" alt="Headshot of Nicole smiling in her studio, her hair in a long braid"></div>
   <div class="copy">
     <h2>Meet Nicole</h2>
     <p class="muted" style="font-size:19px">[SHORT BIO: credentials, coaching background, and why Nicole loves helping women feel at home in their bodies again.]</p>

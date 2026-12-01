@@ -8,7 +8,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--cloud);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:18px;line-height:1.65}
 a{color:var(--ink)}a:hover{color:var(--violet)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;margin:0;letter-spacing:-0.02em;line-height:1.1}
 h2{font-size:48px}
 p{margin:0}
@@ -84,6 +84,17 @@ input::placeholder{color:#7A7196}
 .tile.peach{background:var(--peach-2)}.tile.mint{background:var(--mint-2)}.tile.lav{background:var(--lavender)}
 .ig{font-weight:600;display:flex;align-items:center;gap:8px}
 
+/* Photos */
+.has-img{position:relative;padding:0}
+.has-img > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo.has-img{min-height:480px}
+.hero-photo.has-img > img{object-position:center 35%}
+
+.portrait.has-img > img{object-position:center 30%}
+figure.tile{margin:0}
+.tile.has-img{overflow:hidden;color:#fff}
+.tile.has-img figcaption{position:relative;width:100%;padding:48px 20px 18px;background:linear-gradient(to top,rgba(30,22,56,.72),rgba(30,22,56,0))}
+
 /* Courses */
 .courses{background:var(--lilac)}
 .courses .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
@@ -114,3 +125,6 @@ input::placeholder{color:#7A7196}
   .section{padding-top:64px;padding-bottom:64px}
   .card{padding:24px}
 }
+
+/* Headshot: keep the photo's own 4:5 shape so Nicole is not cropped */
+.portrait.has-img{flex:0 1 420px;aspect-ratio:4/5;min-height:0;padding:0}
