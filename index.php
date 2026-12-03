@@ -167,7 +167,9 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
   <div class="portrait has-img"><img src="assets/img/nicole-portrait.jpg" width="880" height="1100" loading="lazy" alt="Headshot of Nicole smiling in her studio, her hair in a long braid"></div>
   <div class="copy">
     <h2>Meet Nicole</h2>
-    <p class="muted" style="font-size:19px">[SHORT BIO: credentials, coaching background, and why Nicole loves helping women feel at home in their bodies again.]</p>
+    <p class="muted" style="font-size:19px">Hi, I'm Nicole—a certified personal trainer dedicated to helping women feel strong, steady, and at home in their bodies again.</p>
+    <p class="muted" style="font-size:19px">Whether you are returning to movement after time away, navigating how your body changes with age, or rebuilding strength after an injury, my goal is to bridge the gap between physical therapy and confident, everyday fitness. I collaborate closely with local specialists—including leading training sessions alongside pelvic health physical therapists at Oasis Pelvic Health in Bethesda—to ensure every exercise supports core stability, bone health, and joint-friendly progression.</p>
+    <p class="muted" style="font-size:19px">I spent several years in Thailand coaching U.S. expats through major life transitions, helping busy adults build sustainable, realistic fitness routines from scratch. I am back in the U.S. and today, through small-group workshops and self-paced online programs, I focus on practical, judgment-free coaching with attentive form cues so you can trust your body and enjoy moving again.</p>
   </div>
 </section>
 
