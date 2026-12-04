@@ -141,7 +141,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
       <figure class="tile has-img"><img src="assets/img/workshop-group.jpg" width="1200" height="900" loading="lazy" alt="Nicole and a smiling group of women standing arm in arm after a workshop" style="object-position:center 35%"><figcaption>Small groups, big smiles</figcaption></figure>
       <figure class="tile has-img"><img src="assets/img/workshop-warm-up.jpg" width="1000" height="1000" loading="lazy" alt="Nicole demonstrating a lunge with arms raised overhead" style="object-position:center 5%"><figcaption>Gentle, guided sessions</figcaption></figure>
       <figure class="tile has-img"><img src="assets/img/workshop-band-press.jpg" width="1000" height="1000" loading="lazy" alt="Nicole lying on the floor demonstrating a resistance band chest press" style="object-position:center 40%"><figcaption>See more on Instagram</figcaption></figure>
-      <figure class="tile has-img"><img src="assets/img/workshop-jump.jpg" width="1000" height="1000" loading="lazy" alt="Nicole demonstrating a jump with her arms reaching forward" style="object-position:center 12%"><figcaption>Workout videos coming to YouTube</figcaption></figure>
+      <figure class="tile has-img"><img src="assets/img/workshop-jump.jpg" width="1000" height="1000" loading="lazy" alt="Nicole demonstrating a jump with her arms reaching forward" style="object-position:center 12%"><figcaption>Workout videos coming to <a href="https://www.youtube.com/@movewell.nicole" style="color:inherit">YouTube</a></figcaption></figure>
     <?php endif; ?>
   </div>
 </section>
@@ -187,6 +187,7 @@ function signup_form(string $id, string $buttonText, bool $showLabel, ?array $fl
       <a href="#workshops">Workshops</a>
       <a href="#courses">Courses</a>
       <a href="https://www.instagram.com/movewell.nicole">Instagram</a>
+      <a href="https://www.youtube.com/@movewell.nicole">YouTube</a>
     </nav>
     <span>© <?= date('Y') ?> Movewell</span>
   </div>
