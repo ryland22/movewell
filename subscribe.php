@@ -61,6 +61,7 @@ try {
         if ($row['status'] !== 'subscribed') {
             $pdo->prepare("UPDATE subscribers SET status = 'subscribed', first_name = COALESCE(?, first_name) WHERE id = ?")
                 ->execute([$firstName, $row['id']]);
+            notify_signup($email, $firstName, 'resubscribed');
             respond(true, "Welcome back! You're subscribed again.");
         }
         respond(true, "You're already on the list. Thank you!");
@@ -68,6 +69,7 @@ try {
 
     $pdo->prepare('INSERT INTO subscribers (email, first_name, source, ip_address) VALUES (?, ?, ?, ?)')
         ->execute([$email, $firstName, 'website', $_SERVER['REMOTE_ADDR'] ?? null]);
+    notify_signup($email, $firstName);
     respond(true, "Thank you! You're on the list. Look out for Nicole's first note.");
 } catch (PDOException $e) {
     error_log('Subscribe failed: ' . $e->getMessage());
